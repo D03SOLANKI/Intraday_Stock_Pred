@@ -1975,7 +1975,34 @@
       "sector_alpha": "+1.78%",
       "dist_20dma": "-3.9%",
       "rsi": "41.2"
+    },
+    {
+      "rank": "#1",
+      "symbol": "APOLLOTYRE",
+      "entry_date": "2026-12-15",
+      "entry_time": "02:00:30",
+      "entry_price": 463.43,
+      "shares": 6041,
+      "allocated_capital": 2799550.43,
+      "initial_sl": 451.84,
+      "current_sl": 451.84,
+      "trailing_trigger": 481.97,
+      "highest_price_seen": 463.43,
+      "is_trailing_active": false,
+      "tgpi_score": 2.361,
+      "top3_prob": 66.7,
+      "status": "OPEN",
+      "exit_price": null,
+      "exit_time": null,
+      "exit_reason": null,
+      "trade_logic": "APOLLOTYRE ranked #1 in the pure Mid-Cap universe with a TGPI score of 2.361 and an estimated 66.7% probability of ranking among the Top-3 gainers tomorrow. The selection is driven by strong institutional thrust (5.07x 20-DMA volume) and dominant buyer control into close (93% of session range). With a 20-DMA distance of +8.1% and sector alpha of +3.69%, the stock exhibits strong institutional continuation momentum.",
+      "key_drivers": "**Volume Surge:** 5.07x 20-DMA volume (Strong Institutional Thrust) \u2022 **Range Placement:** Closed at 93% of daily range (Dominant Buyer Control into Close) \u2022 **Sector Relative Strength:** +3.69% outperformance vs its industry peer group \u2022 **Moving Average Proximity:** +8.1% above 20-DMA denoting sustained bullish trend structure \u2022 **Volatility State:** ATR compression ratio of 1.20 (Normal Volatility Expansion) \u2022 **RSI Momentum:** 77.3 (in healthy acceleration zone, not overbought) \u2022 **09:30 AM Entry Gate:** Requires opening gap >= +0.35% and 15m low >= previous close to confirm buyer defense \u2022 **Dynamic Trailing Plan:** Initial SL at -2.5%; once gain reaches +4.0%, trailing stop activates at Peak - 3.5% to capture 5%\u201320%+ runner gains",
+      "volume_surge": "5.07x",
+      "range_position": "93%",
+      "sector_alpha": "+3.69%",
+      "dist_20dma": "+8.1%",
+      "rsi": "77.3"
     }
   ],
-  "last_updated": "2026-12-12 08:23:27"
+  "last_updated": "2026-12-15 02:00:30"
 }
